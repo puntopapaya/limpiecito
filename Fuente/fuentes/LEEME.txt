@@ -1,0 +1,5 @@
+Si construir.command no encuentra la fuente Spot Italic instalada en tu Mac,
+copia aquí el archivo de la fuente (.otf o .ttf) y vuelve a construir.
+
+La fuente no se publica en GitHub: el script la usa solo para dibujar el
+logotipo como imagen.
